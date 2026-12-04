@@ -6,8 +6,7 @@
 
 ```text
                                               tushar@vancouver ───────────────────────────────────────
-                                              . Role: ................... Data & AI Analyst @ Moldavite
-               nZh*Wo*ZYu                     . Side.Quest: ................... AI @ Cerebramha
+               nZh*Wo*ZYu                     . Role: ................... AI @ ionmir
               U@$$$B#*##@*                    . Base: ........................... Vancouver, BC, Canada
               &$@oJuf)1fk$X                   . Education: ........ CIS Data Analytics, Douglas College
               #$ku>.   .)bz                   .
