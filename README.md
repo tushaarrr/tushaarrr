@@ -37,8 +37,7 @@
 ```text
 tushar@vancouver ~ % neofetch --profile
 
- now ·········· data & ai analyst @ moldavite
-                co-founder @ cerebramha technologies
+ now ·········· AI @ ionmir
  ships ········ ai agents with approval gates — nothing sends without a human
  languages ···· python · sql · typescript
  backend ······ fastapi · flask · next.js · postgresql · supabase
